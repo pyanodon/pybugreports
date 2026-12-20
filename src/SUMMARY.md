@@ -19,3 +19,5 @@
     - [Recipe GUI](./internal_apis/pyalienlife/recipe-gui.md)
     - [Smart Farm](./internal_apis/pyalienlife/smart-farm.md)
     - [T.U.R.D.](./internal_apis/pyalienlife/turd.md)
+  - [PyAlternativeEnergy](./internal_apis/pyalternativeenergy/README.md)
+    - [Microwave Reciever](./internal_apis/pyalternativeenergy/microwave-reciever.md)
