@@ -16,5 +16,6 @@
     - [Biofluid](./internal_apis/pyalienlife/biofluid.md)
     - [Digosaurs](./internal_apis/pyalienlife/digosaurs.md)
     - [Farming](./internal_apis/pyalienlife/farming.md)
+    - [Recipe GUI](./internal_apis/pyalienlife/recipe-gui.md)
     - [Smart Farm](./internal_apis/pyalienlife/smart-farm.md)
     - [T.U.R.D.](./internal_apis/pyalienlife/turd.md)
