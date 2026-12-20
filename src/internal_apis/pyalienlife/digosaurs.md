@@ -6,8 +6,8 @@ Digosaurs are added in data stage. All prototypes must already exist, this code 
 You can add a new digosaur like this:
 ```lua
 py.mod_data.digosaurus.creatures["digosaurus"] = { -- prototype name of the digosaurus unit
-  proxy = "digosaurus-mineable-proxy",             -- the entity the digosaurus targets when going to mine ore
-  mining_bonus = 1                                 -- mining bonus of this digosaurus. not optional.
+    proxy = "digosaurus-mineable-proxy",             -- the entity the digosaurus targets when going to mine ore
+    mining_bonus = 1                                 -- mining bonus of this digosaurus. not optional.
 }
 ```
 
