@@ -13,5 +13,6 @@
   - [PyStellarExpedition](./internal_apis/pystellarexpedition/README.md)
     - [Rocket Modules](./internal_apis/pystellarexpedition/rocket-modules.md)
   - [PyAlienLife](./internal_apis/pyalienlife/README.md)
+    - [Biofluid](./internal_apis/pyalienlife/biofluid.md)
     - [Digosaurs](./internal_apis/pyalienlife/digosaurs.md)
     - [T.U.R.D.](./internal_apis/pyalienlife/turd.md)
