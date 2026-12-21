@@ -1,24 +1,48 @@
 # Contributing
 This document is centralized in the pybugreports repository for convenience, but applies to all repositories within the pyanodon organization.
 
-## Pull requests
-Maintaining the full mod set is a considerable effort and we owe a lot of thanks to the community contributors who help make this happen. If you wish to write and submit changes, please make sure you follow the guidelines below.
+Maintaining the full mod set is a considerable effort and we owe a lot of thanks to the community contributors who help make this happen.
 
-For information on the project layout, setting up your environment, etc., please see the [docs](https://pyanodon.github.io/pybugreports/).
+## New contributors
+If you are a new pY contributor, we strongly recommend starting with bug reports marked [good first issue](https://github.com/pyanodon/pybugreports/issues?q=is%3Aissue+state%3Aopen+label%3A"good+first+issue") or [minor](https://github.com/pyanodon/pybugreports/issues?q=is%3Aissue+state%3Aopen+label%3A"minor").
+This gives you an opportunity to become familiar with project conventions and maintenance requirements before working on changes with a larger review surface.
 
-### Before writing code for submission:
-- If you're considering a large feature, refactor, or re-organization, please [ask](https://github.com/pyanodon/pybugreports/issues/new) first. Not doing so risks putting a large amount of work into something that may be rejected, and—if your project has been considered or attempted before—there may be good advice on pitfalls to avoid along the way.
-- If you're considering a balance change, please [ask](https://github.com/pyanodon/pybugreports/issues/new) first. Balance is opinionated, and unsolicited pull requests with balance changes will receive heavy skepticism.
-    - Balance changes and bug fixes that break existing production lines should be based on and target the `breaking-changes` branch.
-- Please familarise yourself with the license used by the project and understand that, by submitting a pull request, you allow the project to license your work under those terms.
+## Resources
+- For information on the project layout, branches, setting up your environment, etc., please see the [docs](https://pyanodon.github.io/pybugreports/).
+- For proposals, questions, and feedback, ask in [#development-contributions](https://discord.gg/6jGuhfszw) or [open a discussion](https://github.com/pyanodon/pybugreports/discussions/new).
+  - Some changes may be declined for project management reasons, asking first can save us both a headache.
+
+
+## Pull requests (PRs)
+If you wish to write and submit changes, please make sure you follow the guidelines below.
+
+
+### What is *not* accepted:
+- Most unsolicited balance changes. Balance is intentionally opinionated.
+- <ins>AI-generated or machine-translated code, locales, or PR descriptions.</ins>
+- Large unsolicited refactors or restructuring. Please [ask](https://discord.gg/6jGuhfszw) first if you have a suggested change.
+- Some changes may be declined for project management reasons, even if technically sound.
+
 
 ### When writing code for submission:
-- Follow the coding conventions already present in the project, including style, indentation, and file structure.
-- Limit your commits to relevant changes with concise messages. You are welcome to submit a [draft](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests) that doesn't meet this requirement, but please clean it up before marking it as ready for review.
-- Be aware that pull requests containing content written by generative AI (ChatGPT, Copilot, Gemini, etc.) or machine translation (Google Translate, DeepL, etc.) tools will not be accepted.
+- **Keep reviewability in mind**. An easy-to-write change may require substantial maintainer effort to verify. 
+  - Smaller, focused pull requests are generally easier to review and more likely to be merged promptly.
+  - If larger pull requests are warranted, separate changes or features into distinct commits that can be reviewed individually, and note all changes.
+- **Keep changes limited to what is necessary** for the purpose of the pull request.
+  - Avoid changing existing behavior as part of refactoring or cleanup.
+    - If behavioral changes are unavoidable, document them clearly.
+  - Avoid formatting, cleanup, renaming, or restructuring in a pull request unless directly relevant to your contribution.
+  - Please clean up temporary changes as needed before marking the pull request as ready for review.
+- **Don't add changelog entries**, they will be added when the PR is merged.
+- **Consider using [draft pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests)** for works in progress or early feedback.
+
 
 ### When submitting a pull request:
-- Give your pull request a descriptive title - "fix crash from ABC when clicking XYZ" is a useful summary that doesn't require opening the pull request to understand, "fix crash" is not.
-- Link to any bug reports that your changes address.
-- If you are making changes to multiple project repositories, link to the companion pull requests.
-- Be patient with review comments, if any are provided. Comments asking "why" for code logic are not necessarily requesting changes, but seeking to understand your approach.
+- **Give your pull request a descriptive title**; the goal is a useful summary that doesn't require opening the pull request to understand
+  - e.g. "fix crash from ABC when clicking XYZ", not "fix crash"
+- **Link to any bug reports** that your changes address.
+- **Describe how you tested** the change.
+  - Include reproduction steps, saves, screenshots, or other test material when relevant.
+  - If you could not test part of the change, say so.
+- **Link to any companion PRs** (e.g. if making changes across multiple repositories.)
+- **Be patient with review comments**, if any are provided. Comments asking "why" for code logic are not necessarily requesting changes, but seeking to understand your approach.
