@@ -25,6 +25,11 @@ Docs are located [here](https://pyanodon.github.io/pybugreports/)
 
 If you're adding new functions make sure to document them using [luadoc format](https://stevedonovan.github.io/ldoc/manual/doc.md.html). You should also go into `pybugreports` and edit the `src` folder files and add a new page or edit an existing page to add your new contributions. While editing / creating this new file ensure to change the date at the top saying `As of September 32 1685` to the current date as of editing, do not worry about timezones. Try and make your new contributions to the docs fit the style as the content in the file.
 
+### Environment
+- Use the [FMTK](https://marketplace.visualstudio.com/items?itemName=justarandomgeek.factoriomod-debug) extension for Factorio integration and machine docs integration.
+- Use the [EmmyLua](https://marketplace.visualstudio.com/items?itemName=tangzx.emmylua) extension for the Lua Language Server, and avoid adding warnings where possible. Add annotations to all created methods if possible, and note which ones were not annotated if not.
+- Use the [EmmyLuaCodeStyle](https://marketplace.visualstudio.com/items?itemName=CppCXY.emmylua-codestyle) extension for code formatting, and format your code before submitting the PR. It should use the `.editorconfig` file already present in the repository.
+
 ### General Layout
 
 We have 2 branches for different updates: Master/Main and Breaking Changes
